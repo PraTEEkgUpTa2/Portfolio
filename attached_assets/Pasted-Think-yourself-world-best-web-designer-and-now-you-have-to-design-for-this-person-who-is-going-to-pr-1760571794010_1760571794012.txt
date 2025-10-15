@@ -1,0 +1,71 @@
+Think yourself world best web designer and now you have to design for this person who is going to provide yut the information so make the portfolio so well and trending that it should eye catching and you are world best designer okay 
+
+here is info: 
+
+🧑‍💻 About Me
+
+I’m Prateek Gupta, a Full-Stack Developer passionate about building scalable web applications and solving complex problems through clean, efficient code.
+I specialize in React, Next.js, Node.js, and TypeScript, with hands-on experience integrating APIs, managing databases, and optimizing performance.
+Currently pursuing my B.Tech at NIT Rourkela (2021–2025), I focus on developing fast, user-friendly, and impactful digital products.
+
+⚙️ Tech Stack
+
+Languages: C++, JavaScript, TypeScript
+Frontend: React.js, Next.js, Redux, Context API, Tailwind CSS, Shadcn/UI
+Backend: Node.js, Express.js, REST APIs, WebSockets
+Database: MongoDB, MySQL
+Other Tools: Firebase, Clerk, Git, GitHub
+
+💼 Experience
+
+Web Development Intern — CodSoft
+July 2024 – September 2024 (Remote)
+
+Enhanced web apps using React.js, Redux, and Node.js — improving performance by 15%.
+
+Integrated Redux and Context API for efficient data management and fewer re-renders.
+
+Collaborated with UX teams to improve UI consistency — increasing engagement by 20%.
+
+Debugged and resolved 30+ performance and API issues.
+
+🚀 Projects
+🪙 Solfinity
+
+Next.js, TypeScript, Solana Web3.js, Shadcn/UI
+
+Built a Solana Web3 wallet for secure SOL transfers, balance tracking, and keypair management.
+
+Integrated airdrop requests and wallet creation using Solana Web3.js.
+
+🧠 Quick Deck
+
+Next.js, TypeScript, Gemini API, Firebase, Tailwind CSS
+
+Developed an AI-powered slide generator that converts text into ready-to-export slides (PDF/PPTX).
+
+Added secure Firebase auth, route protection, and dark mode support.
+
+📝 Motion-Note Making Website
+
+Next.js, TypeScript, Convex, Clerk, Tailwind CSS
+
+Created a secure note-taking app with authentication, search, and hierarchical document management.
+
+Improved user experience by 20% through dark/light mode and UI optimizations.
+
+🏆 Achievements
+
+Pre-Finalist, Tally CodeBrewers 2023 (Top 200/12,000+ teams)
+
+Postman API Fundamentals Student Expert (June 2025)
+
+🌐 Links
+
+GitHub: PraTEEkgUpTa2
+
+LinkedIn: Prateek Gupta
+
+LeetCode: prateek_gupta245
+
+Email: prateekgupta23090@gmail.com
